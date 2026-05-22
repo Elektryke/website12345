@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ekologisk mat o dret.</title>
+<link rel="stylesheet" href="bulbmin.css">
+
+<script>
+window.onload = function () {
+    
+    let matDisplay = document.getElementById("matDisplay");
+    
+    let header = document.querySelector(".header");
+    let footer = document.querySelector(".footer");
+    let html = document.querySelector("html");
+    function updateDisplay() {
+        matDisplay.textContent =
+            "mat1: " + hungrig2 +
+            " mat2: " + hungrig3 +
+            " mat3: " + hungrig4 +
+            " mat4: " + hungrig5 +
+            " mat5: " + hungrig6 +
+            " mat6: " + hungrig7 +
+            " mat7: " + hungrig8 +
+            " mat8: " + hungrig9;
+    }
+    let hungrig2=0;
+    let hungrig3=0;
+    let hungrig4=0;
+    let hungrig5=0;
+    let hungrig6=0;
+    let hungrig7=0;
+    let hungrig8=0;
+    let hungrig9=0;
+    let button3 = document.getElementById("Button3");
+    button3.addEventListener("click", function() {
+    hungrig2++;
+    matDisplay.style.borderColor="black";
+    matDisplay.style.visibility="visible";
+    updateDisplay();
+    });
+    let button4 = document.getElementById("Button4");
+    button4.addEventListener("click", function() {
+    hungrig3++;
+    matDisplay.style.borderColor="black";
+    matDisplay.style.visibility="visible";
+    updateDisplay();
+    });
+    let button5 = document.getElementById("Button5");
+    button5.addEventListener("click", function() {
+    hungrig4++;
+    matDisplay.style.borderColor="black";
+    matDisplay.style.visibility="visible";
+    updateDisplay();
+    });
+    let button6 = document.getElementById("Button6");
+    button6.addEventListener("click", function() {
+    hungrig5++;
+    updateDisplay();
+    matDisplay.style.borderColor="black";
+    matDisplay.style.visibility="visible";
+    });
+    let button7 = document.getElementById("Button7");
+    button7.addEventListener("click", function() {
+    hungrig6++;
+    matDisplay.style.borderColor="black";
+    matDisplay.style.visibility="visible";
+    updateDisplay();
+    });
+    let button8 = document.getElementById("Button8");
+    button8.addEventListener("click", function() {
+    hungrig7++;
+    matDisplay.style.borderColor="black";
+    matDisplay.style.visibility="visible";
+    updateDisplay();
+    });
+    let button9 = document.getElementById("Button9");
+    button9.addEventListener("click", function() {
+    hungrig8++;
+    matDisplay.style.borderColor="black";
+    matDisplay.style.visibility="visible";
+    updateDisplay();
+    });
+    let button10 = document.getElementById("Button10");
+    button10.addEventListener("click", function() {
+    hungrig9++;
+    updateDisplay();
+    matDisplay.style.borderColor="black";
+    matDisplay.style.visibility="visible";
+    });
+    let buttondark = document.getElementById("Buttondark");
+let darkMode = false;
+
+buttondark.addEventListener("click", function() {
+
+    let header = document.querySelector(".header");
+    let footer = document.querySelector(".footer");
+    let dag = document.getElementById("Dag");
+    let display = document.getElementById("matDisplay");
+
+    let sections = document.querySelectorAll(
+        ".armored_cannon_beetle_larva, .doodlebug, .ravenous_whiskerpillar, .lesser_spotted_jellyfloat, .red_spectralids, .sputtlefish, .nectarous_dandelfly, .plasm_wraith"
+    );
+
+    if (!darkMode) {
+
+        document.body.style.backgroundColor = "midnightblue";
+
+        header.style.backgroundColor = "blue";
+        header.style.color = "white";
+
+        footer.style.backgroundColor = "blue";
+        footer.style.color = "white";
+
+        html.style.backgroundColor="midnightblue";
+        html.style.color="white";
+        sections.forEach(function(section) {
+            section.style.backgroundColor = "midnightblue";
+            section.style.color = "white";
+        });
+
+        dag.style.backgroundColor = "blue";
+        dag.style.color = "white";
+
+        display.style.backgroundColor = "midnightblue";
+        display.style.color = "white";
+
+        darkMode = true;
+
+    } else {
+
+        document.body.style.backgroundColor = "teal";
+
+        header.style.backgroundColor = "cyan";
+        header.style.color = "midnightblue";
+
+        footer.style.backgroundColor = "cyan";
+        footer.style.color = "midnightblue";
+
+        html.style.backgroundColor = "teal";
+        html.style.color = "teal";
+        sections.forEach(function(section) {
+            section.style.backgroundColor = "teal";
+            section.style.color = "white";
+        });
+
+        dag.style.backgroundColor = "cyan";
+        dag.style.color = "midnightblue";
+
+        display.style.color = "white";
+
+        darkMode = false;
+    }
+
+});
+    
+    let blommor={
+        mat1:document.getElementById("hungrig2"),
+        mat2:document.getElementById("hungrig3"),
+        mat3:document.getElementById("hungrig4"),
+        mat4:document.getElementById("hungrig5"),
+        mat5:document.getElementById("hungrig6"),
+        mat6:document.getElementById("hungrig7"),
+        mat7:document.getElementById("hungrig8"),
+        mat8:document.getElementById("hungrig9")
+    };
+    let day = new Date().getDay();
+    let dag = document.getElementById("Dag");
+
+    switch (day) {
+        case 1:
+            dag.textContent = "Det är måndag idag!";
+            break;
+        case 2:
+            dag.textContent = "Det är tisdag idag!";
+            break;
+        case 3:
+            dag.textContent = "Det är onsdag idag!";
+            break;
+        case 4:
+            dag.textContent = "Det är torsdag idag!";
+            break;
+        case 5:
+            dag.textContent = "Det är fredag idag!";
+            break;
+        case 6:
+            dag.textContent = "Det är lördag idag!";
+            break;
+        case 0:
+            dag.textContent = "Det är söndag idag!";
+            break;
+    }
+}
+</script>
+
+</head>
+
+<body>
+
+<div id="matDisplay"></div>
+<button id="Button3">Lägg till nötter</button>
+<button id="Button4">Lägg till nudlar</button>
+<button id="Button5">Lägg till honung</button>
+<button id="Button6">Lägg till popcorn</button>
+<button id="Button7">Lägg till morötter</button>
+<button id="Button8">Lägg till fruktrullar</button>
+<button id="Button9">Lägg till snack bar</button>
+<button id="Button10">Lägg till chili sås</button>
+<button id="Buttondark">Gör det mörkare</button>
+<h1 id="Dag">Ser du detta så funkar inte dagsystemet.</h1>
+<h2 id="hungrig2"></h2>
+<h3 id="hungrig3"></h3>
+<h4 id="hungrig4"></h4>
+<h5 id="hungrig5"></h5>
+<h6 id="hungrig6"></h6>
+<h7 id="hungrig7"></h7>
+<h8 id="hungrig8"></h8>
+<h9 id="hungrig9"></h9>
+    <div class="container">
+        <div class="header">
+           <p>Välkommen till Matglädje AB!</p>
+        </div>
+       <div class="footer">
+           <p> Info som skulle va i en about sektion </p>
+       </div>
+        <div class="armored_cannon_beetle_larva">
+         <a href="mat.html">
+            <img class="mat" src="img/pexels-alena-shekhovtcova-6940989.jpg" width="200" height="300">
+         </a>
+            <p>nam nam</p>
+        </div>
+       <div class="doodlebug">
+         <a href="matiga_maten.html">
+            <img class="mat" src="img/pexels-jess-vide-5507694.jpg" width="200" height="250">
+         </a>
+            <p>namig nam nam</p>
+       </div>
+       <div class="ravenous_whiskerpillar">
+        <a href="matig_mat.html">
+            <img class="mat" src="img/pexels-nataliaolivera-30666803.jpg" width="200" height="300">
+         </a>
+            <p>Smaskig</p>
+       </div>
+       <div class="lesser_spotted_jellyfloat">
+        <a href="smaskig_mat.html">
+            <img class="mat" src="img/pexels-srattha-nualsate-2695613-13005063.jpg"width="300" height="200">
+         </a>
+            <p>Super god</p>
+       </div>
+       <div class="red_spectralids">
+         <a href="mat2.html">
+            <img class="mat" src="img/pexels-kindelmedia-7457465.jpg" width="200" height="300">
+         </a>
+            <p>nam nam2</p>
+        </div>
+       <div class="sputtlefish">
+         <a href="matiga_maten2.html">
+            <img class="mat" src="img/pexels-delfinotamara-23369785.jpg" width="300" height="200">
+         </a>
+            <p>namig nam nam2</p>
+       </div>
+       <div class="nectarous_dandelfly">
+        <a href="matig_mat2.html">
+            <img class="mat" src="img/pexels-alena-shekhovtcova-6941017.jpg" width="200" height="300">
+         </a>
+            <p>Smaskig2</p>
+       </div>
+       <div class="plasm_wraith">
+        <a href="smaskig_mat2.html">
+            <img class="mat" src="img/pexels-towfiqu-barbhuiya-3440682-13111782.jpg"width="300" height="200">
+         </a>
+            <p>Super god2</p>
+       </div>
+    </div>
+</body>

@@ -1,0 +1,19 @@
+.orange_dwarf_bulborb {
+    background-color: teal;
+}
+
+body {
+    background-color: teal;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px;
+}
+
+.mat {
+    width: 400px;
+    height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
